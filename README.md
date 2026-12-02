@@ -2,9 +2,17 @@
 
 # Zafar Ali Khan Computer Science Portfolio
 
+Cambridge Computer Science: AS Level (9618)
+
 ## My work
 
-Nothing saved yet. Programs I save from CS with ZAK appear here.
+| Course | Topic | Files | Languages |
+|---|---|---|---|
+| AS Level (9618) | [Programming](as-level/programming) | 1 | Python |
+
+Languages: Python
+
+Latest: [hello-input-print-and-f-strings.py](as-level/programming/python/hello-input-print-and-f-strings.py) (2026-12-02)
 
 Built on CS with ZAK · https://cswithzak.com
 
