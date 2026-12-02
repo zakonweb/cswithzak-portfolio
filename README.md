@@ -8,11 +8,11 @@ Cambridge Computer Science: AS Level (9618)
 
 | Course | Topic | Files | Languages |
 |---|---|---|---|
-| AS Level (9618) | [Programming](as-level/programming) | 1 | Python |
+| AS Level (9618) | [Programming](as-level/programming) | 2 | Python |
 
 Languages: Python
 
-Latest: [hello-input-print-and-f-strings.py](as-level/programming/python/hello-input-print-and-f-strings.py) (2026-12-02)
+Latest: [hello-input-print-and-f-strings-py.py](as-level/programming/python/hello-input-print-and-f-strings-py.py) (2026-12-02)
 
 Built on CS with ZAK · https://cswithzak.com
 
