@@ -2,7 +2,7 @@
 
 # Zafar Ali Khan Computer Science Portfolio
 
-Cambridge Computer Science: A2 Level (9618), AS Level (9618)
+Cambridge Computer Science: A2 Level (9618), AS Level (9618), O Level / IGCSE (2210 · 0478)
 
 ## My work
 
@@ -10,10 +10,11 @@ Cambridge Computer Science: A2 Level (9618), AS Level (9618)
 |---|---|---|---|
 | A2 Level (9618) | [Programming](a2-level/programming) | 6 | Pseudocode, Python |
 | AS Level (9618) | [Programming](as-level/programming) | 3 | Python |
+| O Level / IGCSE (2210 · 0478) | [Programming](o-level/programming) | 1 | Pseudocode |
 
 Languages: Pseudocode, Python
 
-Newest file: [Binary-Search-Recursive-Sceptre.pseudo](a2-level/programming/pseudocode/Binary-Search-Recursive-Sceptre.pseudo) (2026-12-03)
+Newest file: [WHILE-example-1.pseudo](o-level/programming/pseudocode/WHILE-example-1.pseudo) (2026-12-03)
 
 Built on CS with ZAK · https://cswithzak.com
 

@@ -1,0 +1,14 @@
+// Saved from CS with ZAK · https://cswithzak.com/tools/pseudocode-runner
+
+DECLARE Count, Value: INTEGER
+Count <- 0
+OUTPUT "Enter a value: "
+INPUT Value
+WHILE Value <> -1 DO
+   IF Value > 10 THEN
+      Count <- Count +1 //Counting
+   ENDIF
+   OUTPUT "Enter a value: "
+   INPUT Value
+ENDWHILE
+OUTPUT "There were ", Count, " inputs > 10."
