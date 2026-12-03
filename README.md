@@ -8,12 +8,12 @@ Cambridge Computer Science: A2 Level (9618), AS Level (9618)
 
 | Course | Topic | Files | Languages |
 |---|---|---|---|
-| A2 Level (9618) | [Programming](a2-level/programming) | 2 | Python |
+| A2 Level (9618) | [Programming](a2-level/programming) | 3 | Python |
 | AS Level (9618) | [Programming](as-level/programming) | 3 | Python |
 
 Languages: Python
 
-Newest file: [linear-search.py](a2-level/programming/python/linear-search.py) (2026-12-03)
+Newest file: [Linear-search-while.py](a2-level/programming/python/Linear-search-while.py) (2026-12-03)
 
 Built on CS with ZAK · https://cswithzak.com
 
