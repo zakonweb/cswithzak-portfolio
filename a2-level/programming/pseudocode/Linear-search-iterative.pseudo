@@ -1,0 +1,43 @@
+// Saved from CS with ZAK · https://cswithzak.com/tools/python-runner
+
+// Binary Search - Iterative
+FUNCTION BSearch(Arr : ARRAY [0:9] OF INTEGER, Target : INTEGER) RETURNS INTEGER
+   DECLARE LB, UB, Mid : INTEGER
+   LB <- 0
+   UB <- 9
+   WHILE LB <= UB DO
+      Mid <- (LB + UB) DIV 2
+      OUTPUT "LB:", LB, "   UB:", UB, "   Mid:",Mid  
+      IF Arr[Mid] = Target THEN
+         RETURN Mid
+      ELSE
+         IF Arr[Mid] < Target THEN
+            LB <- Mid +1
+         ELSE
+            UB <- Mid -1
+         ENDIF
+      ENDIF
+   ENDWHILE
+   RETURN -1
+ENDFUNCTION
+
+DECLARE ThisArr : ARRAY[0:9] OF INTEGER
+DECLARE SearchVal, RetVal : INTEGER
+ThisArr[0] <- 2
+ThisArr[1] <- 3
+ThisArr[2] <- 4
+ThisArr[3] <- 5
+ThisArr[4] <- 6
+ThisArr[5] <- 7
+ThisArr[6] <- 8
+ThisArr[7] <- 9
+ThisArr[8] <- 10
+ThisArr[9] <-11
+OUTPUT "Enter Value to search: "
+INPUT SearchVal
+RetVal <- BSearch(ThisArr, SearchVal)
+IF RetVal = -1 THEN
+   OUTPUT SearchVal, " is not found."
+ELSE
+   OUTPUT SearchVal, " is found @ ", RetVal
+ENDIF
