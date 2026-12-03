@@ -2,17 +2,18 @@
 
 # Zafar Ali Khan Computer Science Portfolio
 
-Cambridge Computer Science: AS Level (9618)
+Cambridge Computer Science: A2 Level (9618), AS Level (9618)
 
 ## My work
 
 | Course | Topic | Files | Languages |
 |---|---|---|---|
+| A2 Level (9618) | [Programming](a2-level/programming) | 1 | Python |
 | AS Level (9618) | [Programming](as-level/programming) | 3 | Python |
 
 Languages: Python
 
-Latest: [speed-test.py](as-level/programming/python/speed-test.py) (2026-12-02)
+Newest file: [Binary-search---iterative.py](a2-level/programming/python/Binary-search---iterative.py) (2026-12-03)
 
 Built on CS with ZAK · https://cswithzak.com
 
