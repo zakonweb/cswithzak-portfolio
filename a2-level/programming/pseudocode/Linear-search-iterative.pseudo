@@ -1,6 +1,6 @@
-// Saved from CS with ZAK · https://cswithzak.com/tools/python-runner
+// Saved from CS with ZAK · https://cswithzak.com/tools/pseudocode-runner
 
-// Binary Search - Iterative
+// Binary Search - Iterative - pseudocode
 FUNCTION BSearch(Arr : ARRAY [0:9] OF INTEGER, Target : INTEGER) RETURNS INTEGER
    DECLARE LB, UB, Mid : INTEGER
    LB <- 0
