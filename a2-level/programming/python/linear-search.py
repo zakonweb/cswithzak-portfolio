@@ -7,7 +7,7 @@ def linearSearch(n):
     Found = False
     for Count in range(len(arr)):
         if arr[Count] == n:
-            Found == True
+            Found = True
             break
     if Found:
         return Count
@@ -15,6 +15,7 @@ def linearSearch(n):
         return -1
 
 arr = [r.randint(1,50) for _ in range(15)]
+print(arr)
 SearchVal = int(input('Enter value to search: '))
 i = linearSearch(SearchVal)
 if i == -1:
