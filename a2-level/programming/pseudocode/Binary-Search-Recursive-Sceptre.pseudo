@@ -1,0 +1,41 @@
+// Saved from CS with ZAK · https://cswithzak.com/tools/pseudocode-runner
+
+// Binary Search - Recursive - IF...ENDIF - pseudocode
+FUNCTION BSearch(Arr : ARRAY [0:9] OF INTEGER, LB, UB, Target : INTEGER) RETURNS INTEGER
+   DECLARE Mid : INTEGER
+   Mid <- (LB + UB) DIV 2
+   IF LB > UB THEN //Base Case
+      RETURN -1
+   ELSE
+      IF Arr[Mid] = Target THEN // Base Case
+         RETURN Mid
+      ELSE  //General case
+         IF Arr[Mid] > Target THEN 
+            RETURN BSearch(Arr, Mid +1, UB, Target)
+         ELSE
+            RETURN BSearch(Arr, LB, Mid -1, Target)
+         ENDIF
+      ENDIF
+   ENDIF
+ENDFUNCTION
+
+DECLARE ThisArr : ARRAY[0:9] OF INTEGER
+DECLARE SearchVal, RetVal : INTEGER
+ThisArr[0] <- 2
+ThisArr[1] <- 3
+ThisArr[2] <- 4
+ThisArr[3] <- 5
+ThisArr[4] <- 6
+ThisArr[5] <- 7
+ThisArr[6] <- 8
+ThisArr[7] <- 9
+ThisArr[8] <- 10
+ThisArr[9] <-11
+OUTPUT "Enter Value to search: "
+INPUT SearchVal
+RetVal <- BSearch(ThisArr, 0, 9, SearchVal)
+IF RetVal = -1 THEN
+   OUTPUT SearchVal, " is not found."
+ELSE
+   OUTPUT SearchVal, " is found @ ", RetVal
+ENDIF
