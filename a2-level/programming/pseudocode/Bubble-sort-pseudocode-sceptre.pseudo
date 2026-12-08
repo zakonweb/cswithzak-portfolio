@@ -1,0 +1,34 @@
+// Saved from CS with ZAK · https://cswithzak.com/tools/python-runner
+
+// *Bubble sort pseudocode - Sceptre*
+DECLARE DataArray : ARRAY [0:5] OF INTEGER
+DECLARE Temp, Passes, Boundry, Index : INTEGER
+DECLARE Swapped : BOOLEAN
+Boundry <- 5
+Swapped <- TRUE
+Passes <- 0
+DataArray[0] <- 30
+DataArray[1] <- 15
+DataArray[2] <- 9
+DataArray[3] <- 5
+DataArray[4] <- 20
+DataArray[5] <- 18
+
+WHILE Boundry > 0 AND Swapped = TRUE
+   Swapped <- FALSE
+   FOR Index <- 0 TO 4
+      IF DataArray[Index] > DataArray[Index +1] THEN
+         Temp <- DataArray[Index]
+         DataArray[Index] <- DataArray[Index +1]
+         DataArray[Index +1] <- Temp
+         Swapped <- TRUE
+      ENDIF
+   NEXT Index
+   Passes <- Passes +1
+   Boundry <- Boundry -1
+ENDWHILE
+
+FOR Index <- 0 TO 5
+   OUTPUT DataArray[Index]
+NEXT Index
+OUTPUT "Passes: ", Passes
