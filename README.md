@@ -8,13 +8,13 @@ Cambridge Computer Science: A2 Level (9618), AS Level (9618), O Level / IGCSE (2
 
 | Course | Topic | Files | Languages |
 |---|---|---|---|
-| A2 Level (9618) | [Programming](a2-level/programming) | 7 | Pseudocode, Python |
+| A2 Level (9618) | [Programming](a2-level/programming) | 8 | Pseudocode, Python |
 | AS Level (9618) | [Programming](as-level/programming) | 3 | Python |
 | O Level / IGCSE (2210 · 0478) | [Programming](o-level/programming) | 2 | Pseudocode |
 
 Languages: Pseudocode, Python
 
-Newest file: [Binary-search-iterative-heuser.py](a2-level/programming/python/Binary-search-iterative-heuser.py) (2026-12-08)
+Newest file: [Bubble-sort-python-scepter.py](a2-level/programming/python/Bubble-sort-python-scepter.py) (2026-12-08)
 
 Built on CS with ZAK · https://cswithzak.com
 
