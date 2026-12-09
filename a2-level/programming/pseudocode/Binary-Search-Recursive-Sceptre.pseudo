@@ -11,9 +11,9 @@ FUNCTION BSearch(Arr : ARRAY [0:9] OF INTEGER, LB, UB, Target : INTEGER) RETURNS
          RETURN Mid
       ELSE  //General case
          IF Arr[Mid] > Target THEN 
-            RETURN BSearch(Arr, Mid +1, UB, Target)
-         ELSE
             RETURN BSearch(Arr, LB, Mid -1, Target)
+         ELSE
+            RETURN BSearch(Arr, Mid +1, UB, Target)
          ENDIF
       ENDIF
    ENDIF
