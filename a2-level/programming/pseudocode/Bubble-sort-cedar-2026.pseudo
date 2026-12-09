@@ -1,0 +1,47 @@
+// Saved from CS with ZAK · https://cswithzak.com/tools/pseudocode-runner
+
+//Bubble Sort - Pseudocode
+PROCEDURE BubbleSort()
+   DECLARE Temp, Passes, Runs, i : INTEGER
+   DECLARE Swapped : BOOLEAN
+   Swapped <- TRUE
+   Passes <- 0
+   Runs <- 5
+   WHILE Runs > 0 AND Swapped = TRUE DO
+      Swapped <- FALSE
+      FOR i <- 0 TO 5
+         IF DataArray[i] > DataArray[i +1] THEN
+            Swapped <- TRUE
+            Temp <- DataArray[i]
+            DataArray[i] <- DataArray[i +1]
+            DataArray[i +1] <- Temp
+         ENDIF
+      NEXT i
+      Runs <- Runs -1
+      Passes <- Passes +1
+   ENDWHILE
+   OUTPUT "Passes: ", Passes
+ENDPROCEDURE   
+
+PROCEDURE PrintDataArray()
+   DECLARE i : INTEGER
+   FOR i <- 0 TO 6
+      OUTPUT DataArray[i]
+   NEXT i
+ENDPROCEDURE
+
+DECLARE DataArray : ARRAY [0:6] OF INTEGER
+DataArray[0] <- 6 
+DataArray[1] <- 0
+DataArray[2] <- 3
+DataArray[3] <- 9
+DataArray[4] <- 7
+DataArray[5] <- 15
+DataArray[6] <- 2
+OUTPUT "Unsorted Array:"
+CALL PrintDataArray()
+OUTPUT " "
+CALL BubbleSort()
+OUTPUT "Sorted Array:"
+CALL PrintDataArray()
+//End of Program
