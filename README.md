@@ -8,13 +8,13 @@ Cambridge Computer Science: A2 Level (9618), AS Level (9618), O Level / IGCSE (2
 
 | Course | Topic | Files | Languages |
 |---|---|---|---|
-| A2 Level (9618) | [Programming](a2-level/programming) | 13 | Pseudocode, Python |
+| A2 Level (9618) | [Programming](a2-level/programming) | 14 | Pseudocode, Python |
 | AS Level (9618) | [Programming](as-level/programming) | 3 | Python |
 | O Level / IGCSE (2210 · 0478) | [Programming](o-level/programming) | 2 | Pseudocode |
 
 Languages: Pseudocode, Python
 
-Newest file: [Insertion-sort-cedar-2026.pseudo](a2-level/programming/pseudocode/Insertion-sort-cedar-2026.pseudo) (2026-12-10)
+Newest file: [insertion-sort-cedar-2026.py](a2-level/programming/python/insertion-sort-cedar-2026.py) (2026-12-10)
 
 Built on CS with ZAK · https://cswithzak.com
 
